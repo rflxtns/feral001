@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient with hue rotation 86.4° -->
+    <linearGradient id="grad7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:hsl(266.4, 100%, 50%);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:hsl(326.4, 100%, 40%);stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Noise texture filter -->
+    <filter id="noise7">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" />
+      <feColorMatrix type="saturate" values="0" />
+      <feBlend mode="overlay" in="SourceGraphic" in2="SourceGraphic" />
+    </filter>
+  </defs>
+
+  <!-- Background gradient -->
+  <rect width="1200" height="630" fill="url(#grad7)" />
+
+  <!-- Texture overlay (subtle) -->
+  <rect width="1200" height="630" fill="white" opacity="0.03" filter="url(#noise7)" />
+
+  <!-- QR Code (centered on left side) -->
+  <!-- You can move this wherever you want in your design -->
+  
+  <!-- QR Code box with border -->
+  <rect x="60" y="140" width="360" height="360" fill="#000000" rx="4" />
+  <rect x="65" y="145" width="350" height="350" fill="#FFFFFF" rx="2" />
+
+  <!-- QR Code image -->
+  <image href="data:image/png;base64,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" x="72" y="152" width="336" height="336" />
+  
+
+  <!-- Pass number reference (small, bottom left corner) -->
+  <!-- Remove this if you don't need it -->
+  <text x="20" y="610" font-family="Arial" font-size="16" fill="rgba(0,0,0,0.3)">7/25</text>
+
+  <!-- Design notes (will be hidden in final) -->
+  <!--
+  DESIGN ZONES:
+  - Left side (0-480): QR code area
+  - Right side (480-1200): Your title, text, graphics
+  - Keep important content inside "safe zone" (40px margins)
+
+  COLOR INFO:
+  - Gradient hue: 266.4° to 326.4°
+  - Each pass has different color via hue rotation
+
+  YOUR ELEMENTS TO ADD:
+  - Title: "TAKING MIME"
+  - Subtitle: "RFLXTNS"
+  - Pass number: "7/25"
+  - Black cat silhouette
+  - Melting clock with 13
+  - Keys (2-3)
+  - Number 13s scattered
+  - "FRI 13TH" text
+  - Stars
+  - Info text boxes
+  -->
+</svg>

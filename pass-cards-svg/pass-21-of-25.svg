@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Terrible MS Paint gradient -->
+    <linearGradient id="bgGrad21" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF00FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFFF00;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Filter for spray paint texture -->
+    <filter id="noise21">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" />
+      <feColorMatrix type="saturate" values="0" />
+      <feBlend mode="overlay" in="SourceGraphic" />
+    </filter>
+
+    <!-- Load Dliyut font -->
+    <style>
+      @font-face {
+        font-family: 'Dliyut';
+        src: url('../fonts/Dliyut.ttf') format('truetype');
+      }
+    </style>
+  </defs>
+
+  <!-- Background gradient -->
+  <rect width="1200" height="630" fill="url(#bgGrad21)" />
+
+  <!-- Spray paint texture overlay -->
+  <rect width="1200" height="630" fill="white" opacity="0.05" filter="url(#noise21)" />
+
+  <!-- LEFT SIDE: QR Code -->
+  <!-- QR Code box with crude border -->
+  <rect x="60" y="125" width="370" height="370" fill="#000000" />
+  <rect x="62" y="127" width="366" height="366" fill="#FFFFFF" />
+
+  <!-- QR Code image -->
+  <image href="data:image/png;base64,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" x="70" y="135" width="350" height="350" />
+
+  <!-- Pass number below QR -->
+  <text x="248" y="560"
+        font-family="'Dliyut', 'Arial Black', sans-serif"
+        font-size="80" font-weight="bold"
+        text-anchor="middle"
+        fill="#000000">
+    21/25
+  </text>
+  <text x="245" y="557"
+        font-family="'Dliyut', 'Arial Black', sans-serif"
+        font-size="80" font-weight="bold"
+        text-anchor="middle"
+        stroke="#FFFF00" stroke-width="6"
+        fill="#00FF00">
+    21/25
+  </text>
+
+  <!-- RIGHT SIDE: Title and info -->
+  <!-- TITLE: "TAKING MIME" with drop shadow -->
+  <text x="748" y="130"
+        font-family="'Dliyut', 'Comic Sans MS', cursive"
+        font-size="90" font-weight="bold"
+        text-anchor="middle"
+        fill="#000000">
+    TAKING MIME
+  </text>
+  <text x="745" y="127"
+        font-family="'Dliyut', 'Comic Sans MS', cursive"
+        font-size="90" font-weight="bold"
+        text-anchor="middle"
+        stroke="#000000" stroke-width="6"
+        fill="#FFFF00">
+    TAKING MIME
+  </text>
+
+  <!-- SUBTITLE: "RFLXTNS" -->
+  <text x="748" y="193"
+        font-family="'Dliyut', 'Comic Sans MS', cursive"
+        font-size="48" font-weight="bold"
+        text-anchor="middle"
+        fill="#000000">
+    RFLXTNS
+  </text>
+  <text x="745" y="190"
+        font-family="'Dliyut', 'Comic Sans MS', cursive"
+        font-size="48" font-weight="bold"
+        text-anchor="middle"
+        stroke="#FFFFFF" stroke-width="3"
+        fill="#FF00FF">
+    RFLXTNS
+  </text>
+
+  <!-- Info text boxes (right side, stacked) -->
+  
+  <rect x="634" y="260" width="222" height="32"
+        fill="#FFFF00" stroke="#000000" stroke-width="2" />
+  <text x="745" y="283"
+        font-family="'Comic Sans MS', cursive"
+        font-size="20" font-weight="bold"
+        text-anchor="middle"
+        fill="#000000">
+    AI GENERATED IMAGE
+  </text>
+  
+  <rect x="595.5" y="315" width="299" height="32"
+        fill="#FFFF00" stroke="#000000" stroke-width="2" />
+  <text x="745" y="338"
+        font-family="'Comic Sans MS', cursive"
+        font-size="20" font-weight="bold"
+        text-anchor="middle"
+        fill="#000000">
+    REDEEMABLE AS COLLECTIBLE
+  </text>
+  
+  <rect x="656" y="370" width="178" height="32"
+        fill="#FFFF00" stroke="#000000" stroke-width="2" />
+  <text x="745" y="393"
+        font-family="'Comic Sans MS', cursive"
+        font-size="20" font-weight="bold"
+        text-anchor="middle"
+        fill="#000000">
+    24 HOUR WINDOW
+  </text>
+  
+  <rect x="639.5" y="425" width="211" height="32"
+        fill="#FFFF00" stroke="#000000" stroke-width="2" />
+  <text x="745" y="448"
+        font-family="'Comic Sans MS', cursive"
+        font-size="20" font-weight="bold"
+        text-anchor="middle"
+        fill="#000000">
+    DONATIONS WELCOME
+  </text>
+
+  <!-- Black cat silhouette (left side, below QR) -->
+  <g transform="translate(245, 85)">
+    <!-- Body -->
+    <ellipse cx="0" cy="10" rx="28" ry="35" fill="#000000" stroke="#000000" stroke-width="2"/>
+    <!-- Head -->
+    <circle cx="0" cy="-20" r="22" fill="#000000"/>
+    <!-- Ears -->
+    <polygon points="-14,-38 -18,-50 -10,-40" fill="#000000"/>
+    <polygon points="14,-38 18,-50 10,-40" fill="#000000"/>
+    <!-- Eyes (green glow) -->
+    <ellipse cx="-8" cy="-22" rx="5" ry="6" fill="#00FF00"/>
+    <ellipse cx="8" cy="-22" rx="5" ry="6" fill="#00FF00"/>
+    <!-- Pupils -->
+    <ellipse cx="-8" cy="-22" rx="2" ry="5" fill="#000000"/>
+    <ellipse cx="8" cy="-22" rx="2" ry="5" fill="#000000"/>
+    <!-- Tail (curved) -->
+    <path d="M 20,30 Q 40,15 48,-8" stroke="#000000" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- Whiskers -->
+    <line x1="-22" y1="-16" x2="-38" y2="-20" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="-22" y1="-12" x2="-38" y2="-12" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="22" y1="-16" x2="38" y2="-20" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="22" y1="-12" x2="38" y2="-12" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+
+  <!-- Melting clock Dali-style (right side, middle) -->
+  <g transform="translate(1050, 340)">
+    <!-- Melting drip -->
+    <ellipse cx="0" cy="30" rx="45" ry="20" fill="#FFFF00" stroke="#000000" stroke-width="3"/>
+    <!-- Clock face -->
+    <circle cx="0" cy="0" r="38" fill="#FFFF00" stroke="#000000" stroke-width="3"/>
+    <!-- Inner circle -->
+    <circle cx="0" cy="0" r="3" fill="#000000"/>
+    <!-- Hour markers -->
+    <circle cx="0" cy="-28" r="2.5" fill="#000000"/>
+    <circle cx="28" cy="0" r="2.5" fill="#000000"/>
+    <circle cx="0" cy="28" r="2.5" fill="#000000"/>
+    <circle cx="-28" cy="0" r="2.5" fill="#000000"/>
+    <!-- 13 at top instead of 12 -->
+    <text x="0" y="-14" font-family="'Dliyut', 'Arial Black', sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#FF0000">13</text>
+    <!-- Clock hands pointing at 13 -->
+    <line x1="0" y1="0" x2="0" y2="-24" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="0" y2="-18" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Vintage key (right side, lower) -->
+  <g transform="translate(1050, 520) rotate(-15)">
+    <!-- Key shaft -->
+    <rect x="-35" y="-3.5" width="55" height="7" fill="#C0C0C0" stroke="#000000" stroke-width="2" rx="2"/>
+    <!-- Key teeth -->
+    <rect x="20" y="3.5" width="4" height="7" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <rect x="26" y="3.5" width="4" height="10" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <rect x="32" y="3.5" width="4" height="5" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <!-- Key head (ornate circle) -->
+    <circle cx="-35" cy="0" r="13" fill="#C0C0C0" stroke="#000000" stroke-width="2"/>
+    <circle cx="-35" cy="0" r="7" fill="none" stroke="#000000" stroke-width="2"/>
+    <circle cx="-35" cy="0" r="3.5" fill="#000000"/>
+  </g>
+
+  <!-- Second key (left bottom corner) -->
+  <g transform="translate(100, 580) rotate(20)">
+    <!-- Key shaft -->
+    <rect x="-30" y="-2.5" width="45" height="5" fill="#808080" stroke="#000000" stroke-width="2" rx="1"/>
+    <!-- Key teeth -->
+    <rect x="15" y="2.5" width="3.5" height="8" fill="#808080" stroke="#000000" stroke-width="1"/>
+    <rect x="20" y="2.5" width="3.5" height="6" fill="#808080" stroke-width="1"/>
+    <rect x="25" y="2.5" width="3.5" height="11" fill="#808080" stroke="#000000" stroke-width="1"/>
+    <!-- Key head (simple circle) -->
+    <circle cx="-30" cy="0" r="10" fill="#808080" stroke="#000000" stroke-width="2"/>
+    <circle cx="-30" cy="0" r="4" fill="#000000"/>
+  </g>
+
+  <!-- Number 13 (top left) -->
+  <text x="85" y="100" font-family="'Dliyut', 'Arial Black', sans-serif" font-size="48" font-weight="bold"
+        fill="#FF0000" stroke="#000000" stroke-width="3" transform="rotate(-10 85 100)">
+    13
+  </text>
+
+  <!-- Number 13 (bottom right corner) -->
+  <text x="1100" y="600" font-family="'Dliyut', 'Arial Black', sans-serif" font-size="52" font-weight="bold"
+        fill="#FF00FF" stroke="#000000" stroke-width="3" opacity="0.7" transform="rotate(15 1100 600)">
+    13
+  </text>
+
+  <!-- Friday the 13th reference (right side near title) -->
+  <text x="1020" y="90" font-family="'Dliyut', 'Arial Black', sans-serif" font-size="24" font-weight="bold"
+        fill="#00FFFF" stroke="#000000" stroke-width="2" transform="rotate(5 1020 90)">
+    FRI 13TH
+  </text>
+
+  <!-- Stars (corners, positioned safely) -->
+  <text x="40" y="50" font-size="40" fill="#FFFF00" stroke="#000000" stroke-width="2">★</text>
+  <text x="1140" y="50" font-size="40" fill="#FFFF00" stroke="#000000" stroke-width="2">★</text>
+  <text x="40" y="610" font-size="40" fill="#FFFF00" stroke="#000000" stroke-width="2">★</text>
+  <text x="460" y="610" font-size="40" fill="#FFFF00" stroke="#000000" stroke-width="2">★</text>
+</svg>

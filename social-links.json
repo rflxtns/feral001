@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Instagram Story",
+    "platform": "instagram",
+    "type": "story",
+    "pid": "dg6eGI1l",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=dg6eGI1l",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=dg6eGI1l"
+  },
+  {
+    "name": "Instagram Feed",
+    "platform": "instagram",
+    "type": "feed",
+    "pid": "fE7cgNgc",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=fE7cgNgc",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=fE7cgNgc"
+  },
+  {
+    "name": "Instagram Bio Link",
+    "platform": "instagram",
+    "type": "bio",
+    "pid": "uR4E02Ql",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=uR4E02Ql",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=uR4E02Ql"
+  },
+  {
+    "name": "Twitter/X",
+    "platform": "twitter",
+    "type": "post",
+    "pid": "1S2tIdXi",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=1S2tIdXi",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=1S2tIdXi"
+  },
+  {
+    "name": "TikTok Bio",
+    "platform": "tiktok",
+    "type": "bio",
+    "pid": "ln8F0mhM",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=ln8F0mhM",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=ln8F0mhM"
+  },
+  {
+    "name": "TikTok Video",
+    "platform": "tiktok",
+    "type": "video",
+    "pid": "kKsOCczh",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=kKsOCczh",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=kKsOCczh"
+  },
+  {
+    "name": "Facebook Post",
+    "platform": "facebook",
+    "type": "post",
+    "pid": "J4OHB-mM",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=J4OHB-mM",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=J4OHB-mM"
+  },
+  {
+    "name": "Discord",
+    "platform": "discord",
+    "type": "message",
+    "pid": "QYxkJYk8",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=QYxkJYk8",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=QYxkJYk8"
+  },
+  {
+    "name": "WhatsApp",
+    "platform": "whatsapp",
+    "type": "message",
+    "pid": "kVc4lAlx",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=kVc4lAlx",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=kVc4lAlx"
+  },
+  {
+    "name": "Email Newsletter",
+    "platform": "email",
+    "type": "newsletter",
+    "pid": "GrY53gg7",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=GrY53gg7",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=GrY53gg7"
+  },
+  {
+    "name": "Reddit",
+    "platform": "reddit",
+    "type": "post",
+    "pid": "jXJEXurD",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=jXJEXurD",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=jXJEXurD"
+  },
+  {
+    "name": "Website/Blog",
+    "platform": "website",
+    "type": "link",
+    "pid": "EvVZGHbn",
+    "url": "https://rflxtns.github.io/taking-mime003?pid=EvVZGHbn",
+    "shortUrl": "rflxtns.github.io/taking-mime003?pid=EvVZGHbn"
+  }
+]

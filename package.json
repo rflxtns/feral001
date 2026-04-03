@@ -1,0 +1,25 @@
+{
+  "name": "taking-mime-redemption",
+  "version": "1.0.0",
+  "description": "QR code redemption system for Taking Mime guest list passes",
+  "type": "module",
+  "scripts": {
+    "generate": "bun generate-qr-codes.js",
+    "generate-passes": "bun generate-passes.js",
+    "generate-passes-svg": "bun generate-passes-svg.js",
+    "generate-templates": "bun generate-templates-svg.js",
+    "generate-final": "bun generate-from-template.js",
+    "generate-from-image": "bun generate-from-image.js",
+    "generate-from-svg": "bun generate-from-svg.js",
+    "generate-promoter-flyers": "bun generate-promoter-flyers.js",
+    "generate-social-links": "bun generate-social-links.js",
+    "test-svg": "bun test-svg.js",
+    "convert-svg-to-png": "./convert-svg-to-png.sh",
+    "convert-promoter-flyers": "./convert-promoter-flyers.sh"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.3",
+    "nanoid": "^5.0.4",
+    "canvas": "^2.11.2"
+  }
+}

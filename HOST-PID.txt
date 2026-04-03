@@ -1,0 +1,12 @@
+# Host PID for Guest List Passes
+
+All 99 guest list passes use this PID:
+aNEClFKV
+
+In Airtable:
+- When you see pid=aNEClFKV, this is a GUEST LIST redemption
+- Mark as "Host" or "Guest List" in your tracking
+
+All other PIDs are either:
+- Promoter flyers (see promoter-codes.json)
+- Direct traffic (no code parameter)

@@ -1,0 +1,82 @@
+========================================
+  TAKING MIME - QUICK START GUIDE
+========================================
+
+STEP 1: CREATE GITHUB PAGES (5 MIN)
+------------------------------------
+1. Go to: https://github.com/new
+2. Name: taking-mime
+3. Public repo
+4. Create repository
+
+5. Upload files:
+   - redeem-instant.html → RENAME to index.html
+   - map.jpg (your venue map)
+
+6. Settings → Pages → Source: main branch → Save
+
+7. Your URL: https://[YOUR-USERNAME].github.io/taking-mime/
+   (Replace YOUR-USERNAME with your actual GitHub username)
+
+
+STEP 2: UPDATE PARTY INFO (2 MIN)
+----------------------------------
+1. Click index.html in GitHub
+2. Click pencil icon (Edit)
+3. Find lines around 300-400 and update:
+   - Address
+   - Doors time
+   - Cover charge
+   - Parking info
+   - Entry instructions
+4. Commit changes
+
+
+STEP 3: GENERATE QR CODES (3 MIN)
+----------------------------------
+1. Open: generate-qr-codes.js
+2. Line 9: Change to YOUR GitHub username:
+
+   const BASE_URL = 'https://YOUR-USERNAME.github.io/taking-mime';
+
+3. Run in terminal:
+
+   cd /Users/mike/Documents/Personal/Programming/01-ACTIVE/313/redemption-system
+   pnpm install
+   pnpm run generate
+
+4. Done! Check qr-codes/ folder:
+   - pass-1-of-25.png through pass-25-of-25.png (guest list)
+   - regular-flyer.png (mass distribution)
+
+
+STEP 4: TEST IT (2 MIN)
+------------------------
+1. Visit: https://[YOUR-USERNAME].github.io/taking-mime/
+2. Scan regular-flyer.png QR with phone
+3. Enter email, click reveal
+4. Should show party info!
+
+5. Scan pass-1-of-25.png QR with phone
+6. Enter email (code auto-filled)
+7. Should show VIP page!
+
+
+STEP 5: DESIGN & PRINT
+-----------------------
+Guest List Passes (25):
+- Use Prompt 10 for MS Paint aesthetic
+- Add QR from pass-X-of-25.png
+- Print and give to VIPs
+
+Regular Flyers (unlimited):
+- Design flyer with event info
+- Add QR from regular-flyer.png
+- Print and distribute everywhere
+
+
+========================================
+DONE! Cost: $0 | Time: 15 minutes
+========================================
+
+Questions? Read SETUP-NOW.md for details.

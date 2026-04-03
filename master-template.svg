@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1080" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Base gradient (will be hue-rotated for each pass) -->
+    <linearGradient id="baseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00FFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF00FF;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Noise texture -->
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" />
+      <feColorMatrix type="saturate" values="0" />
+      <feBlend mode="overlay" in="SourceGraphic" />
+    </filter>
+  </defs>
+
+  <!-- Background gradient (will get hue rotated) -->
+  <rect width="1080" height="1080" fill="url(#baseGradient)" />
+
+  <!-- Texture overlay -->
+  <rect width="1080" height="1080" fill="white" opacity="0.05" filter="url(#noise)" />
+
+  <!-- QR CODE PLACEHOLDER - DO NOT DELETE THIS ID -->
+  <!-- The generator will replace this with the actual QR code for each pass -->
+  <rect id="qr-code-placeholder" x="365" y="365" width="350" height="350" fill="#FFFFFF" stroke="#000000" stroke-width="4" />
+  <text x="540" y="550" font-family="Arial" font-size="24" text-anchor="middle" fill="#666666">QR CODE WILL GO HERE</text>
+
+  <!--
+  DESIGN YOUR PASS CARD HERE!
+
+  Add all your elements:
+  - Title: "TAKING MIME"
+  - Subtitle: "RFLXTNS"
+  - Pass number (use placeholder like "X/25" - you can update per pass if needed)
+  - Black cat, clocks, keys, 13s, stars
+  - Info boxes
+  - Any other design elements
+
+  The entire image will get hue-rotated for each pass (360° / 25 passes).
+
+  IMPORTANT:
+  - Keep the QR code placeholder (id="qr-code-placeholder")
+  - Design around it
+  - Everything will be colorized automatically
+
+  Example elements below (delete and replace with your design):
+  -->
+
+  <!-- Example: Title -->
+  <text x="540" y="150"
+        font-family="Impact, Arial Black, sans-serif"
+        font-size="120"
+        font-weight="bold"
+        text-anchor="middle"
+        fill="#FFFF00"
+        stroke="#000000"
+        stroke-width="6">
+    TAKING MIME
+  </text>
+
+  <!-- Example: Subtitle -->
+  <text x="540" y="220"
+        font-family="Comic Sans MS, cursive"
+        font-size="60"
+        font-weight="bold"
+        text-anchor="middle"
+        fill="#FF00FF"
+        stroke="#000000"
+        stroke-width="3">
+    RFLXTNS
+  </text>
+
+  <!-- Example: Pass number below QR -->
+  <text x="540" y="800"
+        font-family="Arial Black, sans-serif"
+        font-size="120"
+        font-weight="bold"
+        text-anchor="middle"
+        fill="#00FF00"
+        stroke="#000000"
+        stroke-width="6">
+    X/25
+  </text>
+
+  <!-- Example: Info boxes -->
+  <g>
+    <rect x="240" y="860" width="600" height="40" fill="#FFFF00" stroke="#000000" stroke-width="2" />
+    <text x="540" y="888" font-family="Comic Sans MS" font-size="24" font-weight="bold" text-anchor="middle" fill="#000000">
+      AI GENERATED IMAGE
+    </text>
+  </g>
+
+  <g>
+    <rect x="180" y="910" width="720" height="40" fill="#FFFF00" stroke="#000000" stroke-width="2" />
+    <text x="540" y="938" font-family="Comic Sans MS" font-size="24" font-weight="bold" text-anchor="middle" fill="#000000">
+      REDEEMABLE AS COLLECTIBLE
+    </text>
+  </g>
+
+  <g>
+    <rect x="300" y="960" width="480" height="40" fill="#FFFF00" stroke="#000000" stroke-width="2" />
+    <text x="540" y="988" font-family="Comic Sans MS" font-size="24" font-weight="bold" text-anchor="middle" fill="#000000">
+      24 HOUR WINDOW
+    </text>
+  </g>
+
+  <g>
+    <rect x="260" y="1010" width="560" height="40" fill="#FFFF00" stroke="#000000" stroke-width="2" />
+    <text x="540" y="1038" font-family="Comic Sans MS" font-size="24" font-weight="bold" text-anchor="middle" fill="#000000">
+      DONATIONS WELCOME
+    </text>
+  </g>
+
+  <!-- Example: Stars in corners -->
+  <text x="80" y="100" font-size="60" fill="#FFFF00" stroke="#000000" stroke-width="2">★</text>
+  <text x="1000" y="100" font-size="60" fill="#FFFF00" stroke="#000000" stroke-width="2">★</text>
+  <text x="80" y="1060" font-size="60" fill="#FFFF00" stroke="#000000" stroke-width="2">★</text>
+  <text x="1000" y="1060" font-size="60" fill="#FFFF00" stroke="#000000" stroke-width="2">★</text>
+
+  <!--
+  ADD YOUR DESIGN ELEMENTS HERE!
+  - Black cat silhouette
+  - Melting clock with "13"
+  - Keys
+  - Number 13s scattered
+  - "FRI 13TH" text
+  - Any other graphics
+  -->
+
+</svg>
